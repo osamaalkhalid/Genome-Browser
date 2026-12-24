@@ -1,3 +1,5 @@
+<img width="1200" height="1500" alt="Genome-Browser-LinkedIn" src="https://github.com/user-attachments/assets/dd90bb2d-a8d1-4a53-b780-63fd70ac53cb" />
+
 # Genom Tarayıcısı · SQLite
 
 RStudio'da proje dosyasını açın. R konsolunda gerekli paketleri bir kez kurun.
